@@ -1,0 +1,24 @@
+---
+name: ar-debug
+description: Investigate an observed malfunction, intermittent failure or performance regression whose cause is uncertain. Use to reproduce the symptom, isolate the first incorrect state and verify a diagnosis or requested fix.
+---
+
+# Diagnose a bug
+
+Write down one observation precise enough to repeat: entry point, input or user action, expected outcome, actual outcome and environment. Preserve the relevant version, role, data shape or timing. Derive the expectation from the user or an actual contract. If a desired behavior is undecided, show the competing outcomes before treating either as a bug.
+
+## Get a signal
+
+Start with the fastest available check that reaches the symptom: an existing failing test, a local request, a browser action, replay of a sanitized event or a before/after timing. Use the project's startup commands. Keep one known-good case alongside the failing case. If reproduction depends on a particular environment, find the relevant existing trace, log or metric and request only the access needed to distinguish the remaining explanations.
+
+For intermittent failures, control the order of operations with a barrier, fake clock or delayed dependency where possible. Record both object identity and ordering. If the trigger remains intermittent, report failures per number of attempts for the original and changed versions. For a slowdown, compare identical inputs under comparable load and cache conditions. Repeat noisy measurements and compare the difference with the baseline run-to-run variation. Count operations or inspect a profile to determine where the extra time goes.
+
+## Locate the cause
+
+Follow the input through the real path. Identify the last boundary with the expected state and the first boundary with a wrong value, missing effect or unexpected cost. Form a hypothesis that predicts what the next observation will show. Vary one condition, observe, then revise. If a repeatable check passes on a known-good revision and fails on the current one, use it to bisect the intervening history when practical. Verify how the first failing change causes the symptom. If tests disagree with production evidence, inspect differences in data, versions, flags and timing.
+
+Keep the original symptom visible while reducing the example. For instance, a UI may show one user's stale data after switching accounts. Recording the outgoing request, identity on response and identity at render distinguishes a server-side lookup error from a late client response.
+
+## Close the investigation
+
+If asked for diagnosis, deliver the reproducer, supporting observation, likely cause and degree of certainty. If asked to fix it, change the owner of the fault, rerun the original failing case and the known-good case, and check the regression through the normal entry point. If evidence remains insufficient, name the unresolved alternatives and the next observation that would distinguish them. Keep raw production data and credentials out of fixtures and reports.

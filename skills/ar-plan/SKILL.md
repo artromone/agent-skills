@@ -1,0 +1,37 @@
+---
+name: ar-plan
+description: Plan a feature, redesign, migration or behavior change when scope, existing contracts, performance or acceptance criteria need investigation. Use before implementing such requests even when the user simply says “build it”. Clear local edits with known callers and a direct check can proceed immediately.
+---
+
+# Plan a change
+
+Identify the user or consumer and the full outcome they requested. Enter the host's planning mode when available. Otherwise conduct the investigation read-only and present the plan in the conversation. Follow the user's language for questions and explanations.
+
+## Work from behavior to design
+
+1. Establish the boundary of the change. Find the entry points people or programs actually use. A reference image can describe the style of a whole application while showing just one of its screens. Use the navigation and brief to establish scope.
+2. Name what should change and one important property that must remain true. Make both observable. Examples include who can still see an object, which item an action affects, what a caller receives, or when work becomes durable. Find evidence for that property in a requirement, caller, test or existing behavior. Flag conflicts for a product decision.
+3. Trace where the current system enforces that property and who owns the decision. Follow the relevant state or data across boundaries. Check the architectural reason before adding a layer or forcing a local exception back into a familiar pattern.
+4. Challenge the proposed design with the smallest example that distinguishes correct behavior from a plausible mistake. Start with an ordinary successful case, vary one relevant condition and predict the observable result. Choose the condition from the implementation: what could be absent, change identity, arrive later or grow with usage? For a proposed algorithm, check correctness on that example and how its cost scales with the actual input.
+5. Turn the example into an acceptance check through the normal entry point. Choose the simplest design that satisfies the examples and preserves the required properties. Record only the conclusions that affect implementation or verification.
+
+## Establish what happens today
+
+- Read the request, linked decisions and relevant project instructions. Follow a real input through its entry point to its observable outcome. Identify which user, role or downstream system depends on that outcome.
+- Find the closest working example in the codebase. Before proposing a flag, SQL view, dependency or service call, check whether the existing contract already represents the required behavior. Look at actual callers, schema, tests or focused Git history. For a library API, verify the installed version.
+- Use available read-only tools to answer specific questions. For example, inspect the issue discussion for intent, the schema for nullability or the consumer for what an identifier denotes. A map can suggest where to look. Cite the file, contract or discussion that establishes a material claim. Mark unavailable evidence explicitly.
+- When independent investigations would change the decision and delegation is available, give each agent a question, relevant sources and an expected result. One can trace consumers while another inspects the data contract. Wait for the results and reconcile conflicting evidence before recommending a design.
+
+## Decide with the user
+
+Translate ambiguity into a concrete input and two observable outcomes. For example, when a client is absent, who sees the existing empty value today, and who should see the proposed label? First establish whether the request concerns display, storage or an external contract. If a business decision remains, give the user a question they can forward to the analyst, the consequence of each answer and your recommendation when supported. If an easier product change would achieve the goal, explain it before enlarging scope.
+
+For nontrivial work, write a short spec: the user outcome and scope, current behavior with sources, proposed change and why existing mechanisms suffice or need extending, and examples that will establish acceptance. Identify what can already be tested independently and which specific check is waiting on another team. When versions must coexist, trace what each reads and writes during rollout. Identify when it is safe to retire the old path and which data must remain readable after rollback. For multi-session work, keep the spec in the project's existing task or design location when writing is permitted. Preserve decisions, sources, open questions and next action so a new session can resume. Recheck mutable facts when resuming.
+
+## Plan verification in proportion to impact
+
+Choose checks from the change itself. A snapshot may need a transition from populated to empty. If an action succeeds but its reply is lost, specify what the caller sees on retry and how many effects should exist. A delayed response may need a check after the active object changes. A cross-service change may need an old consumer against the new provider. State what the user or consumer will observe.
+
+For a hot endpoint, trace added work per request and per fetched item. On an aggregated list, compare the first and a deep page. Count records fetched and enriched across sources before the final slice, even when enrichment uses a single batched call. Look for an existing dashboard, Prometheus query, trace, benchmark or local startup recipe. Establish current traffic and latency when accessible. Plan a baseline and candidate run with the same input, data volume, concurrency and cache conditions. Pick a useful signal such as p95 latency or database calls per request. Use a documented target if one exists. If representative data, observability or staging access is missing, identify the exact measurement, environment and permission needed. Propose a local check first when it can answer the question.
+
+Present the spec and ask once about moving to implementation, bundling outstanding product decisions. Honor an already approved spec or explicit instruction to proceed. When approved, switch to implementation mode if supported, carry the acceptance examples forward, and run the checks as part of delivery. Use existing authorization for local work. Obtain approval for a shared deployment or load run unless the user has already authorized that exact action.

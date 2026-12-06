@@ -1,0 +1,59 @@
+# Agent Skills for Engineering
+
+A personal toolkit for building and maintaining software with a coding agent. I want the agent to find the existing business rule before it adds a flag, reproduce a bug before it declares a fix, and explain which caller, field or state transition actually matters.
+
+The six skills are independent. Pick one for the job or let your agent select it. Instructions are written in English. The agent answers in your language.
+
+![Six engineering skill names arranged along the fingers of an open hand](assets/ar-skills.webp)
+
+## Pick a skill
+
+| When you ask… | Use | What you should get |
+|---|---|---|
+| “Redesign the whole app using this screen as the reference.” | [ar-plan](skills/ar-plan/SKILL.md) | The affected journeys, decisions that need your input and examples that define done. |
+| “The plan is approved. Build it.” | [ar-implement](skills/ar-implement/SKILL.md) | A complete change verified through the entry points people actually use. |
+| “The wrong playlist sometimes plays after sorting.” | [ar-debug](skills/ar-debug/SKILL.md) | A repeatable input, the first incorrect state and evidence for the cause. |
+| “Can we merge this change to our busiest endpoint?” | [ar-review](skills/ar-review/SKILL.md) | Concrete findings, measured costs where available and any verification still needed. |
+| “Why do these two APIs both return an external ID?” | [ar-explain](skills/ar-explain/SKILL.md) | A worked example tracing what each ID identifies, who assigns it and who consumes it. |
+| “Save the decision so I can resume next week.” | [ar-memory](skills/ar-memory/SKILL.md) | A concise project record with sources, tested state and the next useful action. |
+
+## Get started
+
+Clone the collection somewhere stable:
+
+```sh
+git clone https://github.com/artromone/agent-skills.git ~/src/agent-skills
+```
+
+For OpenChamber backed by OpenCode, merge the relevant entries into your existing OpenCode configuration. This example uses a personal allowlist. Keep the permissions you already depend on when combining rules:
+
+```json
+{
+  "skills": ["~/src/agent-skills/skills"],
+  "permissions": [
+    { "action": "skill", "resource": "*", "effect": "deny" },
+    { "action": "skill", "resource": "ar-plan", "effect": "allow" },
+    { "action": "skill", "resource": "ar-implement", "effect": "allow" },
+    { "action": "skill", "resource": "ar-debug", "effect": "allow" },
+    { "action": "skill", "resource": "ar-review", "effect": "allow" },
+    { "action": "skill", "resource": "ar-explain", "effect": "allow" },
+    { "action": "skill", "resource": "ar-memory", "effect": "allow" }
+  ]
+}
+```
+
+Start a session and ask, for example: **“Use ar-plan to investigate this request. Find who depends on the existing behavior and give me one case that would distinguish the proposed solutions.”**
+
+To use the same style for ordinary conversations, add [Engineering preferences](instructions/engineering.md) to your agent’s standing instructions. Other agents that support `SKILL.md` can load the individual directories under `skills/` through their own discovery mechanism. The skills work with tools already available in the project. Issue trackers, documentation search, profilers and subagents are optional.
+
+Run `python3 maintenance/check.py` after editing to check the catalog, configuration example and local documentation links. The same check runs on pushes and pull requests.
+
+## Where the ideas came from
+
+The initial source review included **Ponytail 5.3.3**, **Matt Pocock’s Skills 1.3.2**, **Superpowers 7.0.2**, **Addy Osmani’s Agent Skills 0.6.19** and four other collections. The [source register](maintenance/sources.md) records the exact commits, versions and practices behind the initial edition. The project examples in the skills generalize lessons from implementation, reviews and debugging.
+
+## Maintain your own edition
+
+Edit the relevant `skills/<name>/SKILL.md` to change when the agent uses it or how it works. Keep general communication preferences in `instructions/engineering.md`. A practical check for an edit is a small example where the old wording led to a poor decision. Record what you expect the agent to observe, run or ask differently.
+
+To see what the community has changed, give an agent the [upstream review prompt](maintenance/review-upstreams.md). It compares pinned commits, looks for evidence behind claims and brings back recommendations for your decision. Local research archives and project notes belong in the ignored `others_skills/` directory.
