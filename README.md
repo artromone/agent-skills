@@ -17,7 +17,29 @@ The six skills are independent. Pick one for the job or let your agent select it
 | “Why do these two APIs both return an external ID?” | [ar-explain](skills/ar-explain/SKILL.md) | A worked example tracing what each ID identifies, who assigns it and who consumes it. |
 | “Save the decision so I can resume next week.” | [ar-memory](skills/ar-memory/SKILL.md) | A concise project record with sources, tested state and the next useful action. |
 
-## Get started
+## Install
+
+With Node.js and npx available, install all six skills for **OpenChamber / OpenCode** across your projects. Run this on the machine where OpenCode runs:
+
+```sh
+npx skills add artromone/agent-skills -a opencode -g --skill '*'
+```
+
+For **one project**, run the same command from its root and omit `-g`. For **Codex** use `-a codex`; for **Claude Code** use `-a claude-code`. To install just one skill, replace `'*'` with its name:
+
+```sh
+npx skills add artromone/agent-skills -a codex --skill ar-review
+```
+
+Preview the collection before installing:
+
+```sh
+npx skills add artromone/agent-skills --list
+```
+
+Start a new agent session and ask it to use `ar-review` on a change. If your OpenCode configuration restricts skill access, allow the desired `ar-*` IDs. The optional [engineering preferences](instructions/engineering.md) can be added separately to your agent’s standing instructions. See the [skills CLI documentation](https://github.com/vercel-labs/skills) for updates, removal and additional agents.
+
+## Use an editable checkout
 
 Clone the collection somewhere stable:
 
