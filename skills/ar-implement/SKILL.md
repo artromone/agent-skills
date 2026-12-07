@@ -7,6 +7,8 @@ description: Implement an approved change or a well-defined local edit. Use when
 
 Start from the latest request and any agreed spec. Recover the scope, acceptance examples and decisions already made. If the task is a clear local edit, inspect its callers, make the edit and run the direct check. If investigation reveals a materially different product decision, explain the new evidence and ask the narrow question that changes implementation.
 
+If new evidence reopens a business rule, use ar-grill when available. Pause the affected work until the decision owner answers and continue independent slices within scope.
+
 ## Choose the implementation
 
 Trace one normal input from its entry point to the result. Locate the owner of the business rule, the closest existing implementation and the consumers affected by changing it. Verify a library call against the installed version. For generated code, edit its source and use the project's generator.

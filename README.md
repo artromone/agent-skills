@@ -19,10 +19,11 @@ The six skills are independent. Pick one for the job or let your agent select it
 
 ## Experimental skills
 
-This branch adds five optional skills to the core six. Try one on a task you already have.
+This branch adds six optional skills to the core six. Try one on a task you already have.
 
 | Request | Skill | Result |
 |---|---|---|
+| “Challenge this plan. Which unresolved decision could change what users get?” | [ar-grill](skills/ar-grill/SKILL.md) | An evidence-led interview and concrete acceptance examples for the decisions reached. |
 | “Verify this library behavior, or compare providers and pricing in depth.” | [ar-research](skills/ar-research/SKILL.md) | A sourced answer or decision brief, with versions, assumptions and unresolved questions. |
 | “Test the mobile checkout or inspect this request in my signed-in browser.” | [ar-browse](skills/ar-browse/SKILL.md) | Browser actions and runtime evidence. See [OpenChamber browser setup](skills/ar-browse/references/setup.md). |
 | “What did this change cost on the busiest endpoint?” | [ar-perf](skills/ar-perf/SKILL.md) | A repeatable baseline and candidate comparison with a stated measurement limit. |
@@ -78,6 +79,7 @@ For OpenChamber backed by OpenCode, merge the relevant entries into your existin
     { "action": "skill", "resource": "ar-review", "effect": "allow" },
     { "action": "skill", "resource": "ar-explain", "effect": "allow" },
     { "action": "skill", "resource": "ar-memory", "effect": "allow" },
+    { "action": "skill", "resource": "ar-grill", "effect": "allow" },
     { "action": "skill", "resource": "ar-research", "effect": "allow" },
     { "action": "skill", "resource": "ar-browse", "effect": "allow" },
     { "action": "skill", "resource": "ar-perf", "effect": "allow" },

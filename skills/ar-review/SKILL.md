@@ -7,6 +7,8 @@ description: Review an implementation, diff or merge request for concrete behavi
 
 Read the request or approved spec, the diff against its actual base and any prior discussion. Establish the user-visible outcome. Check whether the implementation covers the whole scope and preserves behavior other callers rely on. For a generated API, follow the source contract to its generated consumer and normal entry point.
 
+If two plausible requirements give different review verdicts, present the distinguishing case as a product question. Use ar-grill when available to resolve it with the decision owner.
+
 ## Derive a check from the change
 
 Identify the behavior the change promises and a property an existing user or caller relies on. Find who or what enforces each one today. Follow the changed path through its normal entry point, including any consumer outside the diff. If responsibility moves between components, check that the new owner has the data, authority and timing needed to uphold it.

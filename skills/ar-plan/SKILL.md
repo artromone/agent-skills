@@ -24,6 +24,8 @@ Identify the user or consumer and the full outcome they requested. Enter the hos
 
 ## Decide with the user
 
+If the remaining uncertainty needs a conversation, use ar-grill when available. Start with the choice that unlocks the rest of the plan.
+
 Translate ambiguity into a concrete input and two observable outcomes. For example, when a client is absent, who sees the existing empty value today, and who should see the proposed label? First establish whether the request concerns display, storage or an external contract. If a business decision remains, give the user a question they can forward to the analyst, the consequence of each answer and your recommendation when supported. If an easier product change would achieve the goal, explain it before enlarging scope.
 
 For nontrivial work, write a short spec: the user outcome and scope, current behavior with sources, proposed change and why existing mechanisms suffice or need extending, and examples that will establish acceptance. Identify what can already be tested independently and which specific check is waiting on another team. When versions must coexist, trace what each reads and writes during rollout. Identify when it is safe to retire the old path and which data must remain readable after rollback. For multi-session work, keep the spec in the project's existing task or design location when writing is permitted. Preserve decisions, sources, open questions and next action so a new session can resume. Recheck mutable facts when resuming.
