@@ -1,0 +1,12 @@
+---
+name: ar-brief
+description: Turn supplied tickets, threads, meeting notes or transcripts into a concise evidence-linked brief. Use to recover what was actually agreed, what changed and which questions remain open.
+---
+
+# Brief the reader
+
+Identify the reader and the decision they need to make. Read the supplied material in context, including replies, corrections and dates. Use stable message links, timestamps or file locations so the reader can check consequential statements. If part of the record is unavailable, state the gap.
+
+Separate an accepted decision from a suggestion, an observation from a prediction, and a requested action from a commitment. Trace a revised decision to its latest explicit confirmation. When sources disagree, show both interpretations and what would settle the conflict. Record owners and deadlines only when assigned.
+
+Lead with what the reader can act on. Then give the supporting decisions, open questions and next actions with sources. Include enough context to understand why a decision matters. For example, a discussion predicting slow deep pagination justifies a measurement; the claim of an observed slowdown requires a measurement or incident record. Match the user's language. Return the brief in the conversation unless another destination was requested.

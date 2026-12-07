@@ -22,3 +22,5 @@ Example: “The ticket asks to show ‘Unknown’ when the client is missing. Th
 When another person owns the rule, provide a forwardable question with the relevant evidence and expected outcomes. Keep external communication with the user unless they ask you to send it. While awaiting a blocking answer, pause the affected decision and continue independent authorized work. Silence does not settle a business rule.
 
 After each answer, update the affected acceptance example and re-evaluate the remaining questions. Reopen an agreed decision only when new evidence materially changes it. Finish when each material uncertainty is resolved, explicitly delegated or identified as a blocker. Return to the original task at the agreed scope. A short interview usually needs only a decision and its concrete acceptance example.
+
+When the alternatives are already known, ask what outcome matters most and which constraints are binding. Compare the viable options against those criteria using available evidence. Recommend one, identify the tradeoff the user would accept and name the observation that would change your recommendation.
