@@ -19,10 +19,11 @@ The six skills are independent. Pick one for the job or let your agent select it
 
 ## Experimental skills
 
-This branch adds three optional skills to the core six. Try one on a task you already have.
+This branch adds four optional skills to the core six. Try one on a task you already have.
 
 | Request | Skill | Result |
 |---|---|---|
+| “Test the mobile checkout or inspect this request in my signed-in browser.” | [ar-browse](skills/ar-browse/SKILL.md) | Browser actions and runtime evidence. See [OpenChamber browser setup](skills/ar-browse/references/setup.md). |
 | “What did this change cost on the busiest endpoint?” | [ar-perf](skills/ar-perf/SKILL.md) | A repeatable baseline and candidate comparison with a stated measurement limit. |
 | “Do these two consumers agree on what this field means?” | [ar-contract](skills/ar-contract/SKILL.md) | A producer-to-consumer trace, compatibility cases and unresolved product decisions. |
 | “What should I change after these agent sessions?” | [ar-retro](skills/ar-retro/SKILL.md) | An evidence-backed proposal for a prompt, test or tool change and a way to evaluate it. |
@@ -30,7 +31,7 @@ This branch adds three optional skills to the core six. Try one on a task you al
 From this branch's local checkout, install a candidate for OpenCode:
 
 ```sh
-npx skills add ./skills/ar-perf -a opencode -g
+npx skills add ./skills/ar-browse -a opencode -g
 ```
 
 ## Install
@@ -76,6 +77,7 @@ For OpenChamber backed by OpenCode, merge the relevant entries into your existin
     { "action": "skill", "resource": "ar-review", "effect": "allow" },
     { "action": "skill", "resource": "ar-explain", "effect": "allow" },
     { "action": "skill", "resource": "ar-memory", "effect": "allow" },
+    { "action": "skill", "resource": "ar-browse", "effect": "allow" },
     { "action": "skill", "resource": "ar-perf", "effect": "allow" },
     { "action": "skill", "resource": "ar-contract", "effect": "allow" },
     { "action": "skill", "resource": "ar-retro", "effect": "allow" }
