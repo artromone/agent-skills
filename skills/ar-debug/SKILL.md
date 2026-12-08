@@ -11,7 +11,9 @@ Write down one observation precise enough to repeat: entry point, input or user 
 
 Start with the fastest available check that reaches the symptom: an existing failing test, a local request, a browser action, replay of a sanitized event or a before/after timing. Use the project's startup commands. Keep one known-good case alongside the failing case. If reproduction depends on a particular environment, find the relevant existing trace, log or metric and request only the access needed to distinguish the remaining explanations.
 
-For intermittent failures, control the order of operations with a barrier, fake clock or delayed dependency where possible. Record both object identity and ordering. If the trigger remains intermittent, report failures per number of attempts for the original and changed versions. For a slowdown, compare identical inputs under comparable load and cache conditions. Repeat noisy measurements and compare the difference with the baseline run-to-run variation. Count operations or inspect a profile to determine where the extra time goes.
+If a test fails only in the suite, capture the failing order or seed. Run it alone in a fresh process, then narrow the preceding tests while preserving their order. Look for the first one that leaves a fixture, clock, environment variable or process in the wrong state.
+
+For intermittent failures, control the order of operations with a barrier, fake clock or delayed dependency where possible. Wait for the observable state with a bounded timeout. When elapsed time is the behavior under test, advance a controlled clock across the deadline and check the state on each side. Record both object identity and ordering. If the trigger remains intermittent, report failures per number of attempts for the original and changed versions. For a slowdown, compare identical inputs under comparable load and cache conditions. Repeat noisy measurements and compare the difference with the baseline run-to-run variation. Count operations or inspect a profile to determine where the extra time goes.
 
 ## Locate the cause
 

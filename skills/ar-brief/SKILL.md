@@ -9,4 +9,6 @@ Identify the reader and the decision they need to make. Read the supplied materi
 
 Separate an accepted decision from a suggestion, an observation from a prediction, and a requested action from a commitment. Trace a revised decision to its latest explicit confirmation. When sources disagree, show both interpretations and what would settle the conflict. Record owners and deadlines only when assigned.
 
+Keep the qualifiers that determine whether someone can act. “Approved for the pilot if support is staffed” leaves staffing open and limits approval to the pilot. Preserve the speaker, condition and scope when condensing it. When a later summary points back to an earlier decision, cite the original exchange if available. A repeated summary adds no independent confirmation.
+
 Lead with what the reader can act on. Then give the supporting decisions, open questions and next actions with sources. Include enough context to understand why a decision matters. For example, a discussion predicting slow deep pagination justifies a measurement; the claim of an observed slowdown requires a measurement or incident record. Match the user's language. Return the brief in the conversation unless another destination was requested.

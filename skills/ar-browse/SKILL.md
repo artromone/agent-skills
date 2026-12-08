@@ -23,6 +23,8 @@ For an OpenSearch investigation, confirm the data view, time range and timezone.
 
 Capture network and console activity before triggering the action. Match the request to the interaction by route, method, initiator or timestamp. Record status, redirect chain and relevant sanitized payload fields. Separate request duration, waiting for the first byte, transfer and time until the UI updates when the tool exposes those measurements. State units, cache state and what came from a single observation. For intermittent delays repeat the same action when repeatable without side effects.
 
+If the user performs the action, attach first and observe it once. Record when capture started and which tabs or origins the tool covered before drawing conclusions from missing traffic. If a click times out or the connection drops during submission, reconnect to the same tab and check the resulting record or confirmation before considering a retry. If the outcome is still unknown, retry only when a reliable status check shows the first attempt had no effect or the application guarantees the same submission can be repeated safely. Otherwise report the uncertainty.
+
 For cookie problems inspect only relevant names, domain, path, expiry, Secure, HttpOnly, SameSite and any blocked-cookie reason. Check whether the cookie was eligible for the actual request. Use a tool that can project metadata before returning results. Keep cookie values, authorization headers and raw session exports out of tool output, screenshots and reports. If a capability is unavailable, state which observation remains open.
 
 Finish with the target, actions performed, resulting state and evidence. Distinguish a browser-observed failure from an inferred server-side cause.

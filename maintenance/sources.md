@@ -12,3 +12,29 @@ These are public influences on the engineering instructions. The version comes f
 | [blader/humanizer](https://github.com/blader/humanizer) | 4.0.0 | [`a32f24407364c74c812b43c15926d638bee1e072`](https://github.com/blader/humanizer/commit/a32f24407364c74c812b43c15926d638bee1e072) | [SKILL.md](https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/SKILL.md) | Explain technical work plainly while preserving facts and identifiers. |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | 1.109.0 | [`fedbb8201288c0568c6e8b515e5ef9e750237bdd`](https://github.com/garrytan/gstack/commit/fedbb8201288c0568c6e8b515e5ef9e750237bdd) | [review/checklist.md](https://github.com/garrytan/gstack/blob/fedbb8201288c0568c6e8b515e5ef9e750237bdd/review/checklist.md) | Check which behavior a changed assertion or CI gate used to protect. |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 17.2.4 | [`b1887292f0eb8026d74f7c23f32c1ca879291e70`](https://github.com/thedotmack/claude-mem/commit/b1887292f0eb8026d74f7c23f32c1ca879291e70) | [plugin/skills/handoff/SKILL.md](https://github.com/thedotmack/claude-mem/blob/b1887292f0eb8026d74f7c23f32c1ca879291e70/plugin/skills/handoff/SKILL.md) | Preserve disproved approaches when a successor might repeat them. |
+
+## Local collection review, 2026-12-08
+
+The input directory was `others_skills/`. It contained 20 directories and four loose files. A case-insensitive inventory found 311 paths named `SKILL.md`, including host-specific copies and test fixtures. Some workflows live under other names, notably Spec Kit's command templates, Strix's internal Markdown guides, Impeccable's source template and the numbered skill files. The two Spec Kit snapshots differ in three files, including their code-review skill.
+
+Use these source names to find the reasoning behind an individual skill update. Names refer to the supplied local copies. The commit links above identify the separately pinned public snapshots.
+
+| Current skill | Local material | Decision it informs |
+|---|---|---|
+| ar-brief | Humanizer, handoff and decision-writing guidance in skills-main | Preserve who agreed, any condition and the scope of approval. Trace repeated summaries to the original exchange. |
+| ar-browse | Browser diagnostics in gstack and agent-skills-main, session-observation guidance in claude-mem | Bound conclusions by what the browser captured. Resolve an uncertain submission before retrying it. |
+| ar-contract | Spec Kit's analysis template, API and migration guidance in agent-skills-main, loose review notes | Trace an unfamiliar value to the action it triggers in an old consumer, including replay and rollback. |
+| ar-debug | Superpowers' debugging references and skills-main's diagnosis workflow | Isolate leaked state by replaying the failing test order. Control the clock or wait for the relevant state. |
+| ar-explain | Humanizer, skills-main's walkthrough guidance, OpenSpec's documentation verification skill | Recover from a confusing step with actual input and output. Verify a runnable example against the current interface. |
+| ar-grill | skills-main's domain interviews and the LLM Council | Use a case that separates two meanings of a term. Evaluate an independent objection on its evidence. |
+| ar-implement | agent-skills-main's migration and TDD material, Superpowers, Ponytail, Karpathy guidelines and the local Go planning notes | Exercise the ownership boundary, failure case and restart behavior before retiring old code or formats. |
+| ar-memory | claude-mem's search and handoff skills, skills-main's handoff guidance | Retrieve by stable identifiers and resolve conflicts using the original decision or execution result. |
+| ar-perf | gstack's benchmark, agent-skills-main's performance workflow and REA's optimization guidance | Reconcile submitted work with completed work and bound a component speedup by its share of total time. |
+| ar-plan | OpenSpec's update workflow and schema, Spec Kit's analysis and convergence templates | Map outcomes to tasks in both directions. Revisit completed slices when the agreed behavior changes. |
+| ar-prototype | skills-main's UI and logic prototype references, Impeccable and Taste | Compare competing interfaces under the same conditions or replay competing business rules from the same state. |
+| ar-qa | gstack QA, Impeccable's audit and hardening guides, accessibility guidance in agent-skills-main | Check recovery and focus through actual interaction. Exercise a realistic content limit at the relevant viewport. |
+| ar-research | Context7's documentation workflows and Graphify's graph guidance | Verify publisher, package and version. Check decisive graph edges and account for callers outside the index. |
+| ar-retro | Superpowers' session diagnosis, gstack retro and claude-mem's reporting skills | Verify which guidance was available, group repeat corrections and include unflagged tasks when assessing frequency. |
+| ar-review | gstack's checklist, REA's CI audit, Spec Kit's review skill, VibeSec, Strix's counterevidence guide and the loose review notes | Trace sensitive data and access checks on the actual path. Verify that CI collected the test and reconcile earlier findings. |
+
+The remaining loose material included a component-service URL, a skill-discovery guide and a capability list. They identified tools and topics but supplied no additional decision rule for the current skills. Project-specific conventions and generated runtime copies were considered in their original context.

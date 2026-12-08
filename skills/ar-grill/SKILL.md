@@ -11,6 +11,8 @@ Start with the decision that would most change the work. For a rough idea, ask a
 
 Reread the latest spec, including amendments and discussion. Check relevant callers, examples, tests and dependent systems. Keep track of what is observed, what was explicitly decided and what is still an inference. Current behavior can establish what would change; it cannot by itself establish what the business wants next.
 
+When two teams use the same term, check each team's glossary or contract. Find a case where their meanings diverge. For example, an order accepted by the warehouse can still await payment. Asking who may act on that order reveals which event qualifies it as “confirmed.” Carry the agreed meaning into the acceptance example.
+
 Take one plausible alternative seriously. Trace who would experience the difference, which downstream action it would trigger, and what would be hard to undo. If the alternatives produce the same required outcome and the technical choice is reversible, choose the project convention and continue. If they change scope, access, money, stored data, compatibility or the user's success condition, surface the decision while it can still change the work.
 
 ## Run the conversation
@@ -23,4 +25,4 @@ When another person owns the rule, provide a forwardable question with the relev
 
 After each answer, update the affected acceptance example and re-evaluate the remaining questions. Reopen an agreed decision only when new evidence materially changes it. Finish when each material uncertainty is resolved, explicitly delegated or identified as a blocker. Return to the original task at the agreed scope. A short interview usually needs only a decision and its concrete acceptance example.
 
-When the alternatives are already known, ask what outcome matters most and which constraints are binding. Compare the viable options against those criteria using available evidence. Recommend one, identify the tradeoff the user would accept and name the observation that would change your recommendation.
+When the alternatives are already known, ask what outcome matters most and which constraints are binding. If several people or reviewers weigh in, give them the same neutral decision and constraints. Test the strongest objection, including a minority view, against the evidence. Name the assumption behind any disagreement that survives. Recommend an option, identify its tradeoff and say which observation would change the recommendation.
