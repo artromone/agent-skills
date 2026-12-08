@@ -15,6 +15,7 @@ The skills are independent. Pick one for the job or let your agent select it. In
 | “The wrong playlist sometimes plays after sorting.” | [ar-debug](skills/ar-debug/SKILL.md) | A repeatable input, the first incorrect state and evidence for the cause. |
 | “Can we merge this change to our busiest endpoint?” | [ar-review](skills/ar-review/SKILL.md) | Concrete findings, measured costs where available and any verification still needed. |
 | “Why do these two APIs both return an external ID?” | [ar-explain](skills/ar-explain/SKILL.md) | A worked example tracing what each ID identifies, who assigns it and who consumes it. |
+| “Make this release note sound like me and simplify the Russian setup steps.” | [ar-edit](skills/ar-edit/SKILL.md) | An edited draft that keeps the author's voice, technical terms and conditions. |
 | “Save the decision so I can resume next week.” | [ar-memory](skills/ar-memory/SKILL.md) | A concise project record with sources, tested state and the next useful action. |
 | “What did we agree in these tickets and meeting notes?” | [ar-brief](skills/ar-brief/SKILL.md) | Decisions, unresolved questions and their sources. |
 | “Is this feature ready for users?” | [ar-qa](skills/ar-qa/SKILL.md) | Acceptance results, visual mismatches and evidence for the verdict. |
@@ -68,6 +69,7 @@ For OpenChamber backed by OpenCode, merge the relevant entries into your existin
     { "action": "skill", "resource": "ar-debug", "effect": "allow" },
     { "action": "skill", "resource": "ar-review", "effect": "allow" },
     { "action": "skill", "resource": "ar-explain", "effect": "allow" },
+    { "action": "skill", "resource": "ar-edit", "effect": "allow" },
     { "action": "skill", "resource": "ar-memory", "effect": "allow" },
     { "action": "skill", "resource": "ar-brief", "effect": "allow" },
     { "action": "skill", "resource": "ar-qa", "effect": "allow" },
