@@ -1,6 +1,6 @@
 ---
 name: ar-plan
-description: Plan a feature, redesign or migration when the requested behavior, affected callers or delivery steps still need investigation. Use for a design, acceptance criteria or a breakdown into implementable slices.
+description: Plan a proposed change when the user needs design options, acceptance criteria or a breakdown of the work. Use when an open design decision affects what to build or how to roll it out.
 ---
 
 # Plan a change
@@ -17,7 +17,9 @@ Vary one condition that might make the obvious solution wrong. Suppose a missing
 
 ## Turn the example into a check
 
-Describe the smallest change that satisfies the examples. Identify the first slice someone can try, its public entry point and the observable result. A retry after a lost response may require counting the resulting effects. For an algorithm change, check the worked result and how the work grows with the input. On a paginated aggregate, count items fetched and enriched across sources before the final slice. One batched call can hide work that grows with page depth. Compare base and candidate on the same shallow and deep pages, data volume, concurrency and cache state. Use an existing local check and the project's performance target when available. Identify which production or staging measurement still needs access. Separate the check the team can run today from an outcome it can measure only after release.
+Describe the smallest change that satisfies the examples. Identify the first slice someone can try, its public entry point and the observable result. Choose a check that would catch a plausible wrong implementation. For example, after a retry, a successful response can hide a duplicate write. Count the resulting records if the promise is to create exactly one.
+
+When cost or capacity could change the design, identify the input dimension that drives work. Choose two representative workloads that differ along that dimension and state what to count or time. Include work hidden behind a single call if it can grow with the input. Specify what can be checked locally and which claim needs a measurement after release.
 
 If another team owns a dependency, identify what its owner must confirm and which slice QA can exercise in the meantime.
 
