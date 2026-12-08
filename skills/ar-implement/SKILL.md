@@ -7,7 +7,7 @@ description: Implement an approved change or a well-defined local edit. Use when
 
 Start from the latest request and any agreed spec. Recover the scope, acceptance examples and decisions already made. If the task is a clear local edit, inspect its callers, make the edit and run the direct check. If investigation reveals a materially different product decision, explain the new evidence and ask the narrow question that changes implementation.
 
-If new evidence reopens a business rule, use ar-grill when available. Pause the affected work until the decision owner answers and continue independent slices within scope.
+When a finding changes the plan, capture it while the evidence is at hand. In the existing task note or a progress update, state what you expected, which caller, test or observation challenged it, and what decision follows. Distinguish an approach you tried from one you only considered. If the finding reopens a business rule or shared contract, show the decision owner the example on which the choices differ, using ar-grill when available. While awaiting that decision, continue independent slices within scope.
 
 ## Choose the implementation
 
@@ -27,4 +27,4 @@ Split work among agents when independent questions or implementation areas have 
 
 Inspect the final diff against the agreed scope. Run the relevant project commands and exercise the changed entry point. Choose evidence that reaches the claimed outcome. For a redesign, follow the journeys on the agreed screens and compare the rendered result with the reference. For a hot path, execute the agreed before/after check and record the workload and result. If local fixtures can verify correctness but leave a material performance question open, give the narrowest next measurement and request the access it requires.
 
-Report the delivered behavior, the evidence for it and any unresolved limitation. Distinguish changes in the working tree, changes deployed to an environment and outcomes observed there. Carry decisions worth reusing into the project's existing task record when appropriate.
+Report the delivered behavior, the evidence for it and any unresolved limitation. Distinguish changes in the working tree, changes deployed to an environment and outcomes observed there. For a change the engineer will need to trace across components or maintain after a significant design choice, use ar-explain when available. Start the handoff with the acceptance example, the code that determines its result, and any finding that changed the implementation. For a straightforward local edit, a direct result and check suffice.
