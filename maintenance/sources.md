@@ -39,3 +39,17 @@ Use these source names to find the reasoning behind an individual skill update. 
 | ar-review | gstack's checklist, REA's CI audit, Spec Kit's review skill, VibeSec, Strix's counterevidence guide and the loose review notes | Trace sensitive data and access checks on the actual path. Verify that CI collected the test and reconcile earlier findings. |
 
 The remaining loose material included a component-service URL, a skill-discovery guide and a capability list. They identified tools and topics but supplied no additional decision rule for the current skills. Project-specific conventions and generated runtime copies were considered in their original context.
+
+## Follow-up comparison of overlapping workflows
+
+The paths below are relative to the upstream repository in the local collection. They identify the instruction or worked case used to revise a skill.
+
+| Upstream material | Decision in this collection |
+|---|---|
+| OpenSpec, `schemas/spec-driven/schema.yaml` and `skills/openspec-verify-change/SKILL.md`. Spec Kit, `templates/commands/analyze.md`. | In ar-plan, check a changed requirement against the old scenarios, including the input that used to trigger a removed behavior. Reconcile conflicting limits on the same field before handing off a task. |
+| Ponytail, `benchmarks/agentic/tasks.py` (conv-seam) and `skills/ponytail-review/SKILL.md`. Superpowers, `skills/test-driven-development/writing-good-tests.md`. Karpathy Skills, `skills/karpathy-guidelines/SKILL.md`. | In ar-implement, exercise the selected provider through the public operation. In ar-review, check whether independent workers share the mechanism that claims a job. The existing instructions already cover Karpathy's change-scoping and Superpowers' diagnosis workflow. |
+| Context7, `skills/context7-mcp/SKILL.md`. Graphify, `skills/graphify/references/query.md` and `extraction-spec.md` in the same directory. | In ar-research, check the release actually served. Search a graph using the project's own labels and verify an inferred call against its source. |
+| Claude Mem, `plugin/skills/mem-search/SKILL.md`. LLM Council (aiwithremy), `SKILL.md`, advisor and peer review rounds. | In ar-memory, inspect records near a search hit for later corrections. In ar-grill, collect independent views before sharing recommendations and identify common assumptions. |
+| gstack, `browse/SKILL.md.tmpl` and `office-hours/sections/phase-2a-startup-diagnostic.md.tmpl`. | In ar-browse, verify the workspace visible in an authenticated session. In ar-prototype, compare one real job with the user's current workaround and record any manual help. |
+| Impeccable, `skill/reference/adapt.md`. Taste Skill, the keyboard checklist in `skills/taste-skill/SKILL.md` and focus checks in `skills/taste-skill/scripts/consistency.mjs`. | In ar-qa, exercise a control's drag and the page's scroll on the same surface. Check where keyboard focus lands relative to fixed UI. |
+| Humanizer, `SKILL.md`, thread-reply guidance. | In ar-edit, use what the reader already knows to decide how much context a reply or standalone handoff needs. |

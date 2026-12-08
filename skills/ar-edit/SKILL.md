@@ -5,7 +5,7 @@ description: Use when someone asks to humanize a draft, cut boilerplate, match a
 
 # Edit for the reader
 
-Read the passage in context. Who will read it, what do they already know, and what should they learn or do? Keep the source language unless the user requests another. Follow the author's sample when one is available.
+Read the passage in context. Who will read it, what do they already know, and what should they learn or do? For a reply in an existing thread, lead with the answer and keep the new fact or condition that could change the decision. For a standalone note, restore any context its new audience needs from the supplied material. Keep the source language unless the user requests another. Follow the author's sample when one is available.
 
 ## Find the sentence worth keeping
 
