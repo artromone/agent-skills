@@ -14,6 +14,7 @@ The skills are independent. Pick one for the job or let your agent select it. In
 | “The plan is approved. Build it.” | [ar-implement](skills/ar-implement/SKILL.md) | A complete change verified through the entry points people actually use. |
 | “The catalog sometimes takes eight seconds to open after the release. Where is the delay?” | [ar-debug](skills/ar-debug/SKILL.md) | A repeatable input or trace, the first unexpected delay and evidence for the cause. |
 | “Can we merge this change to our busiest endpoint?” | [ar-review](skills/ar-review/SKILL.md) | Concrete findings, measured costs where available and any verification still needed. |
+| “Where is this rule implemented, and which handler calls it?” | [ar-search](skills/ar-search/SKILL.md) | The definition and call sites in the requested checkout, with file and line references. |
 | “Why do these two APIs both return an external ID?” | [ar-explain](skills/ar-explain/SKILL.md) | A worked example tracing what each ID identifies, who assigns it and who consumes it. |
 | “Make this release note sound like me and simplify the Russian setup steps.” | [ar-edit](skills/ar-edit/SKILL.md) | An edited draft that keeps the author's voice, technical terms and conditions. |
 | “Save the decision so I can resume next week.” | [ar-memory](skills/ar-memory/SKILL.md) | A concise project record with sources, tested state and the next useful action. |
@@ -68,6 +69,7 @@ For OpenChamber backed by OpenCode, merge the relevant entries into your existin
     { "action": "skill", "resource": "ar-implement", "effect": "allow" },
     { "action": "skill", "resource": "ar-debug", "effect": "allow" },
     { "action": "skill", "resource": "ar-review", "effect": "allow" },
+    { "action": "skill", "resource": "ar-search", "effect": "allow" },
     { "action": "skill", "resource": "ar-explain", "effect": "allow" },
     { "action": "skill", "resource": "ar-edit", "effect": "allow" },
     { "action": "skill", "resource": "ar-memory", "effect": "allow" },
