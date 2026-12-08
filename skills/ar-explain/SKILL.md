@@ -1,11 +1,13 @@
 ---
 name: ar-explain
-description: Explain how a feature, decision or completed change works to an engineer. Use for code walkthroughs, unfamiliar flows, confusing identifiers, or a request to reconstruct the task, its rationale and evidence.
+description: Explain how a feature, decision or completed change works to an engineer. Use for code walkthroughs, unfamiliar flows, a reader testing their own explanation, confusing identifiers, or a request to reconstruct the task, its rationale and evidence.
 ---
 
 # Explain a change
 
 Answer the user's actual question first. For a completed task, establish what the user needed, how the system behaved before and what a person can observe now. Read the relevant request, diff against its base and linked decisions as available. An implementation establishes how the system works. Attribute historical intent to the ticket, discussion or commit that records it. Label an inferred reason explicitly.
+
+If the reader asks you to check their understanding, start with their account. If they have already given it, check it directly. Otherwise invite them to explain what the user sees and which decision in the code produces that result, then wait. Confirm what matches the evidence. At the first material mismatch, use a concrete input and point to the branch or assertion that settles it. Let them revise that step before moving on. If the evidence is inconclusive, say what would settle the question.
 
 Choose one representative action and trace it in the order it happens. For a handoff, reuse the acceptance example from planning when available. If the reader wants to understand different outcomes, identify the input, prior state or setting that selects the path and show what changes when it differs. Use actual screen names, handlers, RPC methods, input fields, state transitions and consumers from the project. Give enough detail to follow the flow without opening every file. For an algorithm, walk a small input through the transformation and show which property is preserved. For a UI, trace an action through state to what the person sees, including asynchronous updates if they matter.
 

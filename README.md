@@ -86,6 +86,10 @@ For OpenChamber backed by OpenCode, merge the relevant entries into your existin
 
 Start a session and ask, for example: **“Use ar-plan to investigate this request. Find who depends on the existing behavior and give me one case that would distinguish the proposed solutions.”**
 
+For a task you want to understand before designing a fix, try this opening:
+
+> Walk me through one real case from the ticket. Show what the user sees and where that outcome is determined in the code. Give me a chance to propose a cause, then check my prediction. Save the plan for when I ask.
+
 To use the same style for ordinary conversations, add [Engineering preferences](instructions/engineering.md) to your agent’s standing instructions. Other agents that support `SKILL.md` can load the individual directories under `skills/` through their own discovery mechanism. The skills work with tools already available in the project. Issue trackers, documentation search, profilers and subagents are optional.
 
 Run `python3 maintenance/check.py` after editing to check the catalog, configuration example and local documentation links. The same check runs on pushes and pull requests.

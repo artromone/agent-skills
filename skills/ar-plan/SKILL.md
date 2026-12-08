@@ -7,6 +7,10 @@ description: Plan a feature, redesign, migration or behavior change when scope, 
 
 Identify the user or consumer and the full outcome they requested. Enter the host's planning mode when available. Otherwise conduct the investigation read-only and present the plan in the conversation. Follow the user's language for questions and explanations.
 
+If the user asks to understand the task first, keep this turn to the current behavior. Use one case to show who encounters the problem, what they expected and where the evidence first diverges. Leave proposed fixes and the implementation plan for when the user asks to discuss them.
+
+If the user wants to work out a solution themselves, let them make the first prediction. For example, after tracing a missing value, ask where they think it was lost and what they would expect to see there. If they already gave a hypothesis, test its prediction against the caller, a trace or a focused test. Show the first observation that supports or contradicts it. If the evidence fits two explanations, identify the observation that would distinguish them. When discussing designs, compare the smallest viable change with another approach only if a real constraint gives the choice consequences.
+
 ## Work from behavior to design
 
 1. Establish the boundary of the change. Find the entry points people or programs actually use. A reference image can describe the style of a whole application while showing just one of its screens. Use the navigation and brief to establish scope.
