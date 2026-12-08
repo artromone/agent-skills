@@ -1,6 +1,6 @@
 ---
 name: ar-implement
-description: Implement an approved change or a well-defined local edit. Use when coding can start, including when resuming an agreed spec. Choose the simplest complete implementation and verify it through real entry points.
+description: Build a change from agreed requirements, resume an approved implementation or make a clear local edit whose expected result is known.
 ---
 
 # Implement a change

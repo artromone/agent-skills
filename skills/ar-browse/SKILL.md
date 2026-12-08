@@ -1,6 +1,6 @@
 ---
 name: ar-browse
-description: Operate a real browser to test a local web journey across viewports, navigate an authorized signed-in tab, search internal dashboards or diagnose a request using network, cookie metadata, console and timing evidence.
+description: Drive or observe a real browser when the request needs a tab, a signed-in workspace, a viewport check or evidence from DevTools. Use to inspect what a particular browser action sent, received or displayed.
 ---
 
 # Work in a browser

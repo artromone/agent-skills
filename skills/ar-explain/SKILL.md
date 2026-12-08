@@ -1,6 +1,6 @@
 ---
 name: ar-explain
-description: Explain how a feature, decision or completed change works to an engineer. Use for code walkthroughs, unfamiliar flows, a reader testing their own explanation, confusing identifiers, or a request to reconstruct the task, its rationale and evidence.
+description: Walk an engineer through how existing code or a completed change works. Use for a worked example, a confusing identifier, the reason for a decision or a reader checking their understanding.
 ---
 
 # Explain a change

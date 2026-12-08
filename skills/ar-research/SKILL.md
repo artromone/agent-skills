@@ -1,6 +1,6 @@
 ---
 name: ar-research
-description: Look up a fact, verify a current or version-specific claim, compare options, or conduct an in-depth technical, market, business or legal investigation. Use when external or authorized internal evidence can materially improve the answer.
+description: Find and verify evidence for a factual question or decision. Use for version-specific documentation, a sourced comparison of options or an investigation across technical, market, business or legal sources.
 ---
 
 # Research a question

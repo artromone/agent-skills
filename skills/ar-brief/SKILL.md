@@ -1,6 +1,6 @@
 ---
 name: ar-brief
-description: Turn supplied tickets, threads, meeting notes or transcripts into a concise evidence-linked brief. Use to recover what was actually agreed, what changed and which questions remain open.
+description: Summarize supplied tickets, threads or meeting notes for a reader who needs to know what was agreed, what changed and which decisions are still open. Link conclusions to the original exchange.
 ---
 
 # Brief the reader

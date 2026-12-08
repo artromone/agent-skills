@@ -1,6 +1,6 @@
 ---
 name: ar-grill
-description: Interview the user about an idea or stress-test a plan or existing implementation. Use proactively during planning, coding or review when a consequential product or contract decision remains unresolved after checking available evidence. Also use when the user asks to be interviewed or challenged.
+description: Interview the user or challenge a proposed design. Use when they ask to be questioned, or when plausible choices lead to different product behavior and the decision owner must settle which is intended.
 ---
 
 # Interview the decision owner

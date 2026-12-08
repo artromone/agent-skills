@@ -12,7 +12,7 @@ The skills are independent. Pick one for the job or let your agent select it. In
 |---|---|---|
 | “Redesign the whole app using this screen as the reference.” | [ar-plan](skills/ar-plan/SKILL.md) | The affected journeys, decisions that need your input and examples that define done. |
 | “The plan is approved. Build it.” | [ar-implement](skills/ar-implement/SKILL.md) | A complete change verified through the entry points people actually use. |
-| “The wrong playlist sometimes plays after sorting.” | [ar-debug](skills/ar-debug/SKILL.md) | A repeatable input, the first incorrect state and evidence for the cause. |
+| “The catalog sometimes takes eight seconds to open after the release. Where is the delay?” | [ar-debug](skills/ar-debug/SKILL.md) | A repeatable input or trace, the first unexpected delay and evidence for the cause. |
 | “Can we merge this change to our busiest endpoint?” | [ar-review](skills/ar-review/SKILL.md) | Concrete findings, measured costs where available and any verification still needed. |
 | “Why do these two APIs both return an external ID?” | [ar-explain](skills/ar-explain/SKILL.md) | A worked example tracing what each ID identifies, who assigns it and who consumes it. |
 | “Make this release note sound like me and simplify the Russian setup steps.” | [ar-edit](skills/ar-edit/SKILL.md) | An edited draft that keeps the author's voice, technical terms and conditions. |
@@ -23,7 +23,7 @@ The skills are independent. Pick one for the job or let your agent select it. In
 | “Challenge this plan. Which unresolved decision could change what users get?” | [ar-grill](skills/ar-grill/SKILL.md) | An evidence-led interview and concrete acceptance examples for the decisions reached. |
 | “Verify this library behavior, or compare providers and pricing in depth.” | [ar-research](skills/ar-research/SKILL.md) | A sourced answer or decision brief, with versions, assumptions and unresolved questions. |
 | “Test the mobile checkout or inspect this request in my signed-in browser.” | [ar-browse](skills/ar-browse/SKILL.md) | Browser actions and runtime evidence. See [OpenChamber browser setup](skills/ar-browse/references/setup.md). |
-| “What did this change cost on the busiest endpoint?” | [ar-perf](skills/ar-perf/SKILL.md) | A repeatable baseline and candidate comparison with a stated measurement limit. |
+| “How much faster is the new catalog on the same workload?” | [ar-perf](skills/ar-perf/SKILL.md) | Comparable baseline and candidate measurements, run counts and the variation on each side. |
 | “Do these two consumers agree on what this field means?” | [ar-contract](skills/ar-contract/SKILL.md) | A producer-to-consumer trace, compatibility cases and unresolved product decisions. |
 | “What should I change after these agent sessions?” | [ar-retro](skills/ar-retro/SKILL.md) | An evidence-backed proposal for a prompt, test or tool change and a way to evaluate it. |
 
@@ -101,6 +101,8 @@ The initial source review included **Ponytail 5.3.3**, **Matt Pocock’s Skills 
 ## Maintain your own edition
 
 Edit the relevant `skills/<name>/SKILL.md` to change when the agent uses it or how it works. Keep general communication preferences in `instructions/engineering.md`. A practical check for an edit is a small example where the old wording led to a poor decision. Record what you expect the agent to observe, run or ask differently.
+
+To check discovery after changing descriptions, use the [Russian selection cases](maintenance/selection-cases.tsv). Give a fresh session only the skill names, descriptions and request column. Ask it to choose one primary skill or `none`, then compare with the expected column. Repeat with the previous catalog in a separate session. For a disagreement, check whether the requested outcome distinguishes the candidates. To test execution, give the selected skill a task with inputs and inspect its actual result.
 
 To see what the community has changed, give an agent the [upstream review prompt](maintenance/review-upstreams.md). It compares pinned commits, looks for evidence behind claims and brings back recommendations for your decision. Local research archives and project notes belong in the ignored `others_skills/` directory.
 

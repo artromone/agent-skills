@@ -1,6 +1,6 @@
 ---
 name: ar-review
-description: Review an implementation, diff or merge request for concrete behavior regressions and missing acceptance scenarios. Use when assessing a change for merge or verifying that an implemented feature delivers its agreed outcome.
+description: Review a diff, branch or merge request for merge readiness. Use to find behavior regressions, unmet requirements and tests that miss the changed path.
 ---
 
 # Review a change

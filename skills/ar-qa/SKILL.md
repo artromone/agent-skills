@@ -1,6 +1,6 @@
 ---
 name: ar-qa
-description: Conduct acceptance testing of a feature or release across its real entry points. Use when asked whether a feature is ready for its users, including visual acceptance against a supplied reference.
+description: Test a feature against its acceptance criteria and give a release-readiness verdict. Use to exercise real user journeys, check recovery or compare a rendered screen with a supplied design.
 ---
 
 # Accept a feature

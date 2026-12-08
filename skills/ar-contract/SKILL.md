@@ -1,6 +1,6 @@
 ---
 name: ar-contract
-description: Trace a field, event or business rule across independently evolving consumers. Use to resolve conflicting meanings, assess compatibility or identify who must change before a contract can be retired.
+description: Trace what a field, event or rule means to its producers and consumers. Use when teams disagree on its meaning or need to know who would break during a rollout, rollback or removal.
 ---
 
 # Trace a contract
